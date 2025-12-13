@@ -14,13 +14,13 @@
                 <li><a href="#">Blog</a></li>
 
                 {{-- Contoh Dropdown (Bisa disesuaikan nanti) --}}
-                <li class="dropdown"><a href="#"><span>More Pages</span> <i
+                {{-- <li class="dropdown"><a href="#"><span>More Pages</span> <i
                             class="bi bi-chevron-down toggle-dropdown"></i></a>
                     <ul>
                         <li><a href="#">Destination Details</a></li>
                         <li><a href="#">Tour Details</a></li>
                     </ul>
-                </li>
+                </li> --}}
             </ul>
             <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
         </nav>
