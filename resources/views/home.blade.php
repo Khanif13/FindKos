@@ -28,15 +28,15 @@
                         <div class="booking-form-wrapper" data-aos="fade-left" data-aos-delay="200">
                             <div class="booking-form">
                                 <h3 class="form-title">Cari Kos</h3>
-                                <form action="" class="">
+                                <form action="{{ route('cari.kos') }}" method="GET">
                                     {{-- Lokasi --}}
                                     <div class="form-group mb-3">
                                         <label for="destination">Lokasi / Kampus</label>
-                                        <select name="destination" id="destination" class="form-select" required="">
+                                        <select name="destination" id="destination" class="form-select" required>
                                             <option value="">Pilih Area</option>
-                                            <option value="banggaeTimur">Banggae Timur</option>
-                                            <option value="banggae">Banggae</option>
-                                            <option value="majene">Majene Kota</option>
+                                            @foreach ($lokasi as $item)
+                                                <option value="{{ $item->lokasi }}">{{ ucwords(str_replace('_',' ', $item->lokasi)) }}</option>
+                                            @endforeach
                                         </select>
                                     </div>
 
